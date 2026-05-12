@@ -1,0 +1,66 @@
+# --- Font ---
+font-size = 13
+font-thicken = true
+
+# --- Colors (pure black base) ---
+background = #0a0a0a
+foreground = #c0c0c0
+
+# Cursor
+cursor-color = #c0c0c0
+cursor-text = #0a0a0a
+cursor-style = block
+cursor-style-blink = false
+
+# Selection
+selection-background = #2a2a2a
+selection-foreground = #ffffff
+
+# ANSI colors — dark gray palette
+palette = 0=#1a1a1a
+palette = 1=#cc4444
+palette = 2=#5a9e5a
+palette = 3=#c8a84b
+palette = 4=#4a7fa5
+palette = 5=#8a5a9e
+palette = 6=#4a9e9e
+palette = 7=#b0b0b0
+palette = 8=#3a3a3a
+palette = 9=#dd6666
+palette = 10=#7abf7a
+palette = 11=#e0c06a
+palette = 12=#6a9fbf
+palette = 13=#aa7abf
+palette = 14=#6abfbf
+palette = 15=#e0e0e0
+
+# --- Window ---
+window-padding-x = 14
+window-padding-y = 10
+gtk-titlebar = false
+background-opacity = 0.95
+
+# --- Behaviour ---
+scrollback-limit = 10000
+mouse-hide-while-typing = true
+copy-on-select = true
+
+# Cmd+C/V for copy-paste in terminal (distinct from sending to shell)
+keybind = super+c=copy_to_clipboard
+keybind = super+v=paste_from_clipboard
+
+# Cmd+T / Cmd+W for tabs
+keybind = super+t=new_tab
+keybind = super+w=close_surface
+
+# Cmd+D = split vertical, Cmd+Shift+D = split horizontal
+keybind = super+d=new_split:right
+keybind = super+shift+d=new_split:down
+
+# Cmd+K = clear screen
+keybind = super+k=clear_screen
+
+# Cmd++ / Cmd+- = font size
+keybind = super+equal=increase_font_size:1
+keybind = super+minus=decrease_font_size:1
+keybind = super+zero=reset_font_size
