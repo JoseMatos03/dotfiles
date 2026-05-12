@@ -87,4 +87,13 @@ source $ZSH/oh-my-zsh.sh
 # Example aliases
 # alias zshconfig="mate ~/.zshrc"
 # alias ohmyzsh="mate ~/.oh-my-zsh"
+
+# Starship
 eval "$(starship init zsh)"
+
+# Autosuggestions — accept suggestion with → arrow key
+source /usr/share/zsh-autosuggestions/zsh-autosuggestions.zsh
+ZSH_AUTOSUGGEST_HIGHLIGHT_STYLE="fg=#555555"
+
+# Syntax highlighting — keep this last
+source /usr/share/zsh-syntax-highlighting/zsh-syntax-highlighting.zsh

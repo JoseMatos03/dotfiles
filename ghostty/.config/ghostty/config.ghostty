@@ -1,4 +1,5 @@
 # --- Font ---
+font-style = GeistMono Nerd Font
 font-size = 13
 font-thicken = true
 
@@ -17,22 +18,22 @@ selection-background = #2a2a2a
 selection-foreground = #ffffff
 
 # ANSI colors — dark gray palette
-palette = 0=#1a1a1a
-palette = 1=#cc4444
-palette = 2=#5a9e5a
-palette = 3=#c8a84b
-palette = 4=#4a7fa5
-palette = 5=#8a5a9e
-palette = 6=#4a9e9e
-palette = 7=#b0b0b0
-palette = 8=#3a3a3a
-palette = 9=#dd6666
-palette = 10=#7abf7a
-palette = 11=#e0c06a
-palette = 12=#6a9fbf
-palette = 13=#aa7abf
-palette = 14=#6abfbf
-palette = 15=#e0e0e0
+palette = 0=#323437
+palette = 1=#ff5454
+palette = 2=#8cc85f
+palette = 3=#e3c78a
+palette = 4=#80a0ff
+palette = 5=#cf87e8
+palette = 6=#79dac8
+palette = 7=#c6c6c6
+palette = 8=#949494
+palette = 9=#ff5189
+palette = 10=#36c692
+palette = 11=#c6c684
+palette = 12=#74b2ff
+palette = 13=#ae81ff
+palette = 14=#85dc85
+palette = 15=#e4e4e4
 
 # --- Window ---
 window-padding-x = 14
